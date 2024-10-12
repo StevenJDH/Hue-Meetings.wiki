@@ -9,5 +9,5 @@ Hue Meetings is a tool that was developed to help make working from home a littl
 <details>
 <summary><b>Answer</b></summary>
 
-The program was built using C# in Visual Studio 2022 using .NET 6 for Windows.
+The program was built using C# in Visual Studio 2022 using .NET 8 for Windows.
 </details>
